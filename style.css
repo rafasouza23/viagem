@@ -1,0 +1,166 @@
+    *{
+    box-sizing: border-box;
+    margin: 0;
+}
+header{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+}
+#img{
+    height: 100px;
+    width: 100px;
+}
+main{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: row;
+}
+p{
+    margin-top: 40px;
+    margin-left: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 60px;
+}
+#container{
+    width: 400px;
+    height: 400px;
+    border: solid 2px white;
+    text-align: center;
+    background-image: url(https://www.guiadasemana.com.br/contentFiles/image/opt_w1024h1024/2019/07/FEA/64082_shutterstock-773610940-fuji.jpg);
+    background-size: 100% 100%;
+    margin: 300px 100px;
+    /* transição suave */
+    transition: all 0.5s ease-in-out;
+    border-radius: 40px;
+}
+
+#container:hover{
+    border-radius: 40px;
+    background-image: url(https://www.conexaotravel.com.br/ad/upload/imagens/paginas/fotos_23_destinos.jpg);
+    background-size: 100% 100%; 
+    border: solid 4px rgb(192, 126, 5);
+
+    /* animações de transformação */
+    transform: scale(1.1);
+
+    /* transform: rotate(-5deg); */
+    /* transform: translate(-100px, 100px) */
+}
+#portugal{
+    width: 400px;
+    height: 400px;
+    border: solid 2px white;
+    text-align: center;
+    background-image: url(https://forbes.com.br/wp-content/uploads/2025/10/Life_imigracao-em-portugal-1000x1000.jpg);
+    background-size: 100% 100%;
+    margin: 300px 100px;
+    /* transição suave */
+    transition: all 0.5s ease-in-out;
+    border-radius: 40px;
+}
+
+#portugal:hover{
+    border-radius: 40px;
+    background-image: url(https://vaipromundo.com.br/wp-content/uploads/2024/05/1440x600_banner_blogvpmportugal-600x600.png);
+    background-size: 100% 100%; 
+    border: solid 4px rgb(192, 126, 5);
+
+    /* animações de transformação */
+    transform: scale(1.1);
+
+    /* transform: rotate(-5deg); */
+    /* transform: translate(-100px, 100px) */
+}
+#franca{
+    width: 400px;
+    height: 400px;
+    border: solid 2px white;
+    text-align: center;
+    background-image: url(https://viagem.cnnbrasil.com.br/wp-content/uploads/sites/5/2024/07/torre-eiffel.jpg?w=1200&h=1200&crop=1);
+    background-size: 100% 100%;
+    margin: 300px 100px;
+    /* transição suave */
+    transition: all 0.5s ease-in-out;
+    border-radius: 40px;
+}
+
+#franca:hover{
+    border-radius: 40px;
+    background-image: url(https://terrasantaviagens.com.br/wp-content/uploads/2023/11/Arco_do_Triunfo_Paris_Franca_blog.png);
+    background-size: 100% 100%; 
+    border: solid 4px rgb(192, 126, 5);
+
+    /* animações de transformação */
+    transform: scale(1.1);
+
+    /* transform: rotate(-5deg); */
+    /* transform: translate(-100px, 100px) */
+}
+#italia{
+    width: 400px;
+    height: 400px;
+    border: solid 2px white;
+    text-align: center;
+    background-image: url(https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2025/03/24151639/Viajar-para-Italia-guia-completo-para-planejar-sua-viagem-dos-sonhos-620x620.jpg);
+    background-size: 100% 100%;
+    margin: 300px 100px;
+    /* transição suave */
+    transition: all 0.5s ease-in-out;
+    border-radius: 40px;
+}
+
+#italia:hover{
+    border-radius: 40px;
+    background-image: url(https://d2yfnz5to9nvdi.cloudfront.net/wp-content/uploads/2017/09/guia-destinos-voesimples-europa-italia-roma.jpg);
+    background-size: 100% 100%; 
+    border: solid 4px rgb(192, 126, 5);
+
+    /* animações de transformação */
+    transform: scale(1.1);
+
+    /* transform: rotate(-5deg); */
+    /* transform: translate(-100px, 100px) */
+}
+#eua{
+    width: 400px;
+    height: 400px;
+    border: solid 2px white;
+    text-align: center;
+    background-image: url(https://viagem.cnnbrasil.com.br/wp-content/uploads/sites/5/2024/05/Castelo-da-Aurora-Unsplash.jpg?w=1200&h=1200&crop=1);
+    background-size: 100% 100%;
+    margin: 300px 100px;
+    /* transição suave */
+    transition: all 0.5s ease-in-out;
+    border-radius: 40px;
+}
+
+#eua:hover{
+    border-radius: 40px;
+    background-image: url(https://brasilia.deboa.com/wp-content/uploads/2024/04/McDonalds-inaugura-em-Samambaia_DeBoa-Bras%C3%ADlia.jpg);
+    background-size: 100% 100%; 
+    border: solid 4px rgb(192, 126, 5);
+
+    /* animações de transformação */
+    transform: scale(1.1);
+
+    /* transform: rotate(-5deg); */
+    /* transform: translate(-100px, 100px) */
+}
+
+h3{
+    font-size: 40px;
+    margin: 330px 100px;
+    color: black;
+    background-color: white;
+}
+h4{
+    text-align: center;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
